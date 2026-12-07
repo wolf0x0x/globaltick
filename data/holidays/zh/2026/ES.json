@@ -44,7 +44,7 @@
     "displayName": "Día de Andalucía"
   },
   {
-    "date": "2026-03-01",
+    "date": "2026-03-02",
     "localName": "Dia de les Illes Balears",
     "name": "Day of the Balearic Islands",
     "countryCode": "ES",
@@ -58,6 +58,26 @@
       "Public"
     ],
     "displayName": "Dia de les Illes Balears"
+  },
+  {
+    "date": "2026-03-19",
+    "localName": "San José",
+    "name": "Saint Joseph's Day",
+    "countryCode": "ES",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "ES-GA",
+      "ES-MC",
+      "ES-NC",
+      "ES-PV",
+      "ES-VC"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ],
+    "displayName": "San José"
   },
   {
     "date": "2026-04-02",
@@ -111,6 +131,7 @@
     "fixed": false,
     "global": false,
     "counties": [
+      "ES-CM",
       "ES-CT",
       "ES-IB",
       "ES-RI",
@@ -291,6 +312,7 @@
     "global": false,
     "counties": [
       "ES-CT",
+      "ES-GA",
       "ES-VC"
     ],
     "launchYear": null,
@@ -455,6 +477,30 @@
     "displayName": "Día de todos los Santos"
   },
   {
+    "date": "2026-11-02",
+    "localName": "Día siguiente a Todos los Santos",
+    "name": "All Saints Day",
+    "countryCode": "ES",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "ES-AN",
+      "ES-AR",
+      "ES-AS",
+      "ES-CN",
+      "ES-CM",
+      "ES-CL",
+      "ES-EX",
+      "ES-MD",
+      "ES-NC"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ],
+    "displayName": "Día siguiente a Todos los Santos"
+  },
+  {
     "date": "2026-12-06",
     "localName": "Día de la Constitución",
     "name": "Constitution Day",
@@ -467,6 +513,30 @@
       "Public"
     ],
     "displayName": "Día de la Constitución"
+  },
+  {
+    "date": "2026-12-07",
+    "localName": "Lunes siguiente al Día de la Constitución Española",
+    "name": "Constitution Day",
+    "countryCode": "ES",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "ES-AN",
+      "ES-AR",
+      "ES-AS",
+      "ES-CB",
+      "ES-CL",
+      "ES-EX",
+      "ES-MD",
+      "ES-MC",
+      "ES-RI"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ],
+    "displayName": "Lunes siguiente al Día de la Constitución Española"
   },
   {
     "date": "2026-12-08",
@@ -504,7 +574,8 @@
     "fixed": false,
     "global": false,
     "counties": [
-      "ES-CT"
+      "ES-CT",
+      "ES-IB"
     ],
     "launchYear": null,
     "types": [
