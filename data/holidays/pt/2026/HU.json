@@ -154,6 +154,20 @@
     "displayName": "Mindenszentek"
   },
   {
+    "date": "2026-12-24",
+    "localName": "Szenteste",
+    "name": "Christmas Eve",
+    "countryCode": "HU",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public"
+    ],
+    "displayName": "Szenteste"
+  },
+  {
     "date": "2026-12-25",
     "localName": "Karácsony",
     "name": "Christmas Day",
