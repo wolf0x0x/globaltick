@@ -14,8 +14,78 @@
     "displayName": "Tahun Baru Masehi"
   },
   {
+    "date": "2026-01-16",
+    "localName": "Isra Mikraj Nabi Muhammad SAW",
+    "name": "Isra and Mi'raj",
+    "countryCode": "ID",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public"
+    ],
+    "displayName": "Isra Mikraj Nabi Muhammad SAW"
+  },
+  {
+    "date": "2026-02-17",
+    "localName": "Tahun Baru Imlek",
+    "name": "Chinese New Year",
+    "countryCode": "ID",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public"
+    ],
+    "displayName": "Tahun Baru Imlek"
+  },
+  {
+    "date": "2026-03-19",
+    "localName": "Hari Suci Nyepi",
+    "name": "Day of Silence",
+    "countryCode": "ID",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public"
+    ],
+    "displayName": "Hari Suci Nyepi"
+  },
+  {
+    "date": "2026-03-21",
+    "localName": "Idulfitri",
+    "name": "Eid al-Fitr",
+    "countryCode": "ID",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public"
+    ],
+    "displayName": "Idulfitri"
+  },
+  {
+    "date": "2026-03-22",
+    "localName": "Idulfitri",
+    "name": "Eid al-Fitr",
+    "countryCode": "ID",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public"
+    ],
+    "displayName": "Idulfitri"
+  },
+  {
     "date": "2026-04-03",
-    "localName": "Wafat Isa Almasih",
+    "localName": "Wafat Yesus Kristus",
     "name": "Good Friday",
     "countryCode": "ID",
     "fixed": false,
@@ -25,11 +95,11 @@
     "types": [
       "Public"
     ],
-    "displayName": "Wafat Isa Almasih"
+    "displayName": "Wafat Yesus Kristus"
   },
   {
     "date": "2026-04-05",
-    "localName": "Paskah",
+    "localName": "Kebangkitan Yesus Kristus (Paskah)",
     "name": "Easter Sunday",
     "countryCode": "ID",
     "fixed": false,
@@ -39,7 +109,7 @@
     "types": [
       "Public"
     ],
-    "displayName": "Paskah"
+    "displayName": "Kebangkitan Yesus Kristus (Paskah)"
   },
   {
     "date": "2026-05-01",
@@ -57,7 +127,7 @@
   },
   {
     "date": "2026-05-14",
-    "localName": "Kenaikan Isa Almasih",
+    "localName": "Kenaikan Yesus Kristus",
     "name": "Ascension Day",
     "countryCode": "ID",
     "fixed": false,
@@ -67,7 +137,35 @@
     "types": [
       "Public"
     ],
-    "displayName": "Kenaikan Isa Almasih"
+    "displayName": "Kenaikan Yesus Kristus"
+  },
+  {
+    "date": "2026-05-27",
+    "localName": "Iduladha",
+    "name": "Eid al-Adha",
+    "countryCode": "ID",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public"
+    ],
+    "displayName": "Iduladha"
+  },
+  {
+    "date": "2026-05-31",
+    "localName": "Hari Raya Waisak",
+    "name": "Vesak Day",
+    "countryCode": "ID",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public"
+    ],
+    "displayName": "Hari Raya Waisak"
   },
   {
     "date": "2026-06-01",
@@ -84,6 +182,20 @@
     "displayName": "Hari Lahir Pancasila"
   },
   {
+    "date": "2026-06-16",
+    "localName": "1 Muharam Tahun Baru Islam",
+    "name": "Islamic New Year",
+    "countryCode": "ID",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public"
+    ],
+    "displayName": "1 Muharam Tahun Baru Islam"
+  },
+  {
     "date": "2026-08-17",
     "localName": "Hari Ulang Tahun Kemerdekaan Republik Indonesia",
     "name": "Independence Day",
@@ -98,8 +210,22 @@
     "displayName": "Hari Ulang Tahun Kemerdekaan Republik Indonesia"
   },
   {
+    "date": "2026-08-25",
+    "localName": "Maulid Nabi Muhammad SAW",
+    "name": "Prophet Muhammad's Birthday",
+    "countryCode": "ID",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public"
+    ],
+    "displayName": "Maulid Nabi Muhammad SAW"
+  },
+  {
     "date": "2026-12-25",
-    "localName": "Hari Raya Natal",
+    "localName": "Kelahiran Yesus Kristus",
     "name": "Christmas Day",
     "countryCode": "ID",
     "fixed": false,
@@ -109,6 +235,6 @@
     "types": [
       "Public"
     ],
-    "displayName": "Hari Raya Natal"
+    "displayName": "Kelahiran Yesus Kristus"
   }
 ]
